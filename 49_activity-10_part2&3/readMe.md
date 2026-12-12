@@ -1,0 +1,1 @@
+This section handles data filtering from MongoDB.
