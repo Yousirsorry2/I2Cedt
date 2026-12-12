@@ -1,0 +1,23 @@
+# Dependencies (ครอบคลุม node_modules ทั้งใน backend และ frontend ทุกโฟลเดอร์ย่อย)
+node_modules/
+
+# Environment variables (ซ่อนไฟล์ .env ที่มีรหัสผ่าน/DB URI แต่ยังเก็บ .env.template ไว้)
+.env
+.env.local
+.env.*.local
+!.env.template
+!.env.example
+
+# Build outputs & Cache
+dist/
+build/
+.cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db

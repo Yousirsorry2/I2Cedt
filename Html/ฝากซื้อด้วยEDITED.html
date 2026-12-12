@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ฝากซื้อด้วย</title>
+</head>
+<body>
+
+<header>
+<h1>ฝากซื้อด้วย</h1>
+</header>
+
+<main>
+<section aria-labelledby="people-heading">
+<h2 id="people-heading">รายชื่อผู้มีสิทธิฝากซื้อ</h2>
+<p>(ชื่อคนในกลุ่มที่มาร่วมทำวันนี้)</p>
+<ul>
+<li>อติวงศ์ สุชาโต</li>
+<li>โปรดปราน บุณยพุกกณะ</li>
+<li>ณัฐวุฒิ หนูไฟโรจน์</li>
+</ul>
+</section>
+
+<section aria-labelledby="orders-heading">
+<h2 id="orders-heading">รายการฝากซื้อ</h2>
+<form>
+<table>
+<caption>รายการฝากซื้อปัจจุบัน</caption>
+<thead>
+<tr>
+<th scope="col">ของที่ฝากซื้อ</th>
+<th scope="col">ชื่อผู้ฝากซื้อ</th>
+<th scope="col">ราคา (บาท)</th>
+<th scope="col">ดำเนินการ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>โค้กส้ม (ขวด)</td>
+<td>อติวงศ์ สุชาโต</td>
+<td>18.0</td>
+<td><button type="button">ลบ</button></td>
+</tr>
+<tr>
+<td>ข้าวผัดปู (เผ็ดด้วย)</td>
+<td>ณัฐวุฒิ หนูไฟโรจน์</td>
+<td>45.0</td>
+<td><button type="button">ลบ</button></td>
+</tr>
+<tr>
+<td>ปูอัดแพ็คเล็ก</td>
+<td>โปรดปราน บุณยพุกกณะ</td>
+<td>40.0</td>
+<td><button type="button">ลบ</button></td>
+</tr>
+<tr>
+<td>น้ำทิพย์ (เอาขวดไม่รวยยาบ)</td>
+<td>ณัฐวุฒิ หนูไฟโรจน์</td>
+<td>7.0</td>
+<td><button type="button">ลบ</button></td>
+</tr>
+<tr>
+<td>C-Vitt มะนาว</td>
+<td>ณัฐวุฒิ หนูไฟโรจน์</td>
+<td>15.50</td>
+<td><button type="button">ลบ</button></td>
+</tr>
+<tr>
+<td>
+<label for="new-item">ของที่ฝากซื้อ</label>
+<input type="text" id="new-item" name="new-item">
+</td>
+<td>
+<label for="new-person">ผู้ฝากซื้อ</label>
+<select id="new-person" name="new-person">
+<option value="">-- เลือกผู้ฝากซื้อ --</option>
+<option>อติวงศ์ สุชาโต</option>
+<option>โปรดปราน บุณยพุกกณะ</option>
+<option>ณัฐวุฒิ หนูไฟโรจน์</option>
+</select>
+</td>
+<td>
+<label for="new-price">ราคา</label>
+<input type="number" id="new-price" name="new-price" step="0.01">
+</td>
+<td><button type="submit">เพิ่ม</button></td>
+</tr>
+</tbody>
+</table>
+</form>
+</section>
+</main>
+
+</body>
+</html>
